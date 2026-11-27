@@ -10,44 +10,44 @@
 <body class="bg-slate-950 text-slate-100 font-sans antialiased">
 
     <!-- NAVBAR -->
-    <!-- Barre du haut : reste collée en haut de l'écran au défilement (sticky top-0), fond sombre semi-transparent, flou d'arrière-plan, bordure basse grise et priorité d'affichage au-dessus du reste (z-50) -->
+<!-- Barre de navigation collée en haut de l'écran (sticky top-0), au-dessus des autres éléments (z-50), avec fond sombre léger, flou d'arrière-plan et bordure inférieure -->
 <header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur border-b border-slate-800">
 
-    <!-- Conteneur intérieur : largeur max de 1200px (max-w-6xl), centré horizontalement (mx-auto), marges gauche/droite de 24px (px-6), marges haut/bas de 14px (py-3.5), alignement en ligne (flex), éléments poussés aux extrémités (justify-between), centrés verticalement (items-center), espace de 16px entre blocs (gap-4) et empilement vertical sur écran moyen/mobile (flex-col lg:flex-row) -->
+    <!-- Conteneur centré sur max 1200px (max-w-6xl), marges latérales 24px, disposition verticale sur mobile puis horizontale dès grand écran (lg:flex-row) -->
     <div class="max-w-6xl mx-auto px-6 py-3.5 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
 
-        <!-- Logo / Nom du duo : texte grand et très gras (text-xl font-extrabold), lettre espacée serrée (tracking-tight), couleur blanche (text-white), sans soulignement (no-underline) et sur une seule ligne (whitespace-nowrap) -->
+        <!-- Lien d'ancre vers #accueil servant de logo, en gras, sans soulignement et sur une seule ligne (whitespace-nowrap) -->
         <a href="#accueil" class="text-xl font-extrabold tracking-tight text-white no-underline whitespace-nowrap">
 
-            <!-- Partie colorée du logo en violet/indigo clair (text-indigo-400) -->
+            <!-- Accent coloré sur la seconde partie du nom du duo -->
             Duo<span class="text-indigo-400">Studio</span>
         </a>
 
-        <!-- Zone des liens : affichage flexible (flex), alignés au centre verticalement (items-center), retour à la ligne si besoin (flex-wrap), espace horizontal de 20px (gap-x-5) et espace vertical de 8px (gap-y-2) -->
+        <!-- Liste des liens de navigation interne : flexible, centrée verticalement, retour à la ligne si besoin et espacements horizontal/vertical -->
         <nav class="flex items-center flex-wrap gap-x-5 gap-y-2">
 
-            <!-- Lien Accueil : texte gris clair (text-slate-300), taille 14px (text-sm), passe au blanc au survol (hover:text-white), transition douce (transition), pas de coupure de mot (whitespace-nowrap) -->
+            <!-- Lien vers la section Accueil (#accueil) -->
             <a href="#accueil" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Accueil</a>
 
-            <!-- Lien L'équipe -->
+            <!-- Lien vers la section L'équipe (#equipe) -->
             <a href="#equipe" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">L'équipe</a>
 
-            <!-- Lien Services -->
+            <!-- Lien vers la section Services (#services) -->
             <a href="#services" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Services</a>
 
-            <!-- Lien Process -->
+            <!-- Lien vers la section Process (#process) -->
             <a href="#process" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Process</a>
 
-            <!-- Lien Réalisations -->
+            <!-- Lien vers la section Réalisations (#realisations) -->
             <a href="#realisations" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Réalisations</a>
 
-            <!-- Lien Résultats -->
+            <!-- Lien vers la section Résultats (#resultats) -->
             <a href="#resultats" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Résultats</a>
 
-            <!-- Lien Tarifs -->
+            <!-- Lien vers la section Tarifs (#tarifs) -->
             <a href="#tarifs" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Tarifs</a>
 
-            <!-- Bouton d'action : fond indigo (bg-indigo-600), plus foncé au survol (hover:bg-indigo-500), texte blanc et semi-gras (text-white font-semibold), taille 14px (text-sm), marges intérieures (px-4 py-2), coins arrondis (rounded-lg), transition douce (transition) et sur une seule ligne (whitespace-nowrap) -->
+            <!-- Bouton d'appel à l'action menant à la section Contact (#contact), mis en valeur en indigo -->
             <a href="#contact" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm px-4 py-2 rounded-lg transition whitespace-nowrap">Nous contacter</a>
 
         </nav>
