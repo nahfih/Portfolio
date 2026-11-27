@@ -10,39 +10,51 @@
 <body class="bg-slate-950 text-slate-100 font-sans antialiased">
 
     <!-- NAVBAR -->
-    <header class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800">
-        <nav class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="#" class="text-xl font-bold tracking-tight text-white">MonNom<span class="text-indigo-500">.</span></a>
-            <div class="flex gap-6 text-sm text-slate-300">
-                <a href="#services" class="hover:text-white transition">Services</a>
-                <a href="#projets" class="hover:text-white transition">Projets</a>
-                <a href="#contact" class="hover:text-white transition">Contact</a>
-            </div>
-        </nav>
-    </header>
+    <!-- Barre du haut : reste collée en haut de l'écran au défilement (sticky top-0), fond sombre semi-transparent, flou d'arrière-plan, bordure basse grise et priorité d'affichage au-dessus du reste (z-50) -->
+<header class="sticky top-0 z-50 bg-slate-950/85 backdrop-blur border-b border-slate-800">
 
-    <!-- HERO SECTION -->
-    <main class="max-w-5xl mx-auto px-6">
-        <section class="py-20 md:py-28 flex flex-col items-start gap-6">
-            <span class="px-3 py-1 text-xs font-medium bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-full">
-                Disponible pour missions freelance
-            </span>
-            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
-                Je transforme vos idées en <span class="text-indigo-400">contenu & stratégies</span> qui convertissent.
-            </h1>
-            <p class="text-lg text-slate-400 max-w-2xl">
-                Remplace ce texte par ton accroche principale : ce que tu fais, pour qui, et le résultat concret que tu apportes.
-            </p>
-            <div class="flex flex-wrap gap-4 pt-2">
-                <a href="#projets" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded-lg transition">
-                    Voir mes projets
-                </a>
-                <a href="#contact" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white font-medium rounded-lg transition">
-                    Me contacter
-                </a>
-            </div>
-        </section>
-    </main>
+    <!-- Conteneur intérieur : largeur max de 1200px (max-w-6xl), centré horizontalement (mx-auto), marges gauche/droite de 24px (px-6), marges haut/bas de 14px (py-3.5), alignement en ligne (flex), éléments poussés aux extrémités (justify-between), centrés verticalement (items-center), espace de 16px entre blocs (gap-4) et empilement vertical sur écran moyen/mobile (flex-col lg:flex-row) -->
+    <div class="max-w-6xl mx-auto px-6 py-3.5 flex flex-col lg:flex-row justify-between items-start lg:items-center gap-4">
+
+        <!-- Logo / Nom du duo : texte grand et très gras (text-xl font-extrabold), lettre espacée serrée (tracking-tight), couleur blanche (text-white), sans soulignement (no-underline) et sur une seule ligne (whitespace-nowrap) -->
+        <a href="#accueil" class="text-xl font-extrabold tracking-tight text-white no-underline whitespace-nowrap">
+
+            <!-- Partie colorée du logo en violet/indigo clair (text-indigo-400) -->
+            Duo<span class="text-indigo-400">Studio</span>
+        </a>
+
+        <!-- Zone des liens : affichage flexible (flex), alignés au centre verticalement (items-center), retour à la ligne si besoin (flex-wrap), espace horizontal de 20px (gap-x-5) et espace vertical de 8px (gap-y-2) -->
+        <nav class="flex items-center flex-wrap gap-x-5 gap-y-2">
+
+            <!-- Lien Accueil : texte gris clair (text-slate-300), taille 14px (text-sm), passe au blanc au survol (hover:text-white), transition douce (transition), pas de coupure de mot (whitespace-nowrap) -->
+            <a href="#accueil" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Accueil</a>
+
+            <!-- Lien L'équipe -->
+            <a href="#equipe" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">L'équipe</a>
+
+            <!-- Lien Services -->
+            <a href="#services" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Services</a>
+
+            <!-- Lien Process -->
+            <a href="#process" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Process</a>
+
+            <!-- Lien Réalisations -->
+            <a href="#realisations" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Réalisations</a>
+
+            <!-- Lien Résultats -->
+            <a href="#resultats" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Résultats</a>
+
+            <!-- Lien Tarifs -->
+            <a href="#tarifs" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Tarifs</a>
+
+            <!-- Bouton d'action : fond indigo (bg-indigo-600), plus foncé au survol (hover:bg-indigo-500), texte blanc et semi-gras (text-white font-semibold), taille 14px (text-sm), marges intérieures (px-4 py-2), coins arrondis (rounded-lg), transition douce (transition) et sur une seule ligne (whitespace-nowrap) -->
+            <a href="#contact" class="bg-indigo-600 hover:bg-indigo-500 text-white font-semibold text-sm px-4 py-2 rounded-lg transition whitespace-nowrap">Nous contacter</a>
+
+        </nav>
+    </div>
+</header>
+
+    
 
 </body>
 </html>
