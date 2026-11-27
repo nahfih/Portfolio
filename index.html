@@ -1,11 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Portfolio Freelance</title>
+    <!-- Chargement instantané de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <h1>Portfolio</h1>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased">
+
+    <!-- NAVBAR -->
+    <header class="sticky top-0 z-50 bg-slate-950/80 backdrop-blur border-b border-slate-800">
+        <nav class="max-w-5xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold tracking-tight text-white">MonNom<span class="text-indigo-500">.</span></a>
+            <div class="flex gap-6 text-sm text-slate-300">
+                <a href="#services" class="hover:text-white transition">Services</a>
+                <a href="#projets" class="hover:text-white transition">Projets</a>
+                <a href="#contact" class="hover:text-white transition">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main class="max-w-5xl mx-auto px-6">
+        <section class="py-20 md:py-28 flex flex-col items-start gap-6">
+            <span class="px-3 py-1 text-xs font-medium bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 rounded-full">
+                Disponible pour missions freelance
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-tight">
+                Je transforme vos idées en <span class="text-indigo-400">contenu & stratégies</span> qui convertissent.
+            </h1>
+            <p class="text-lg text-slate-400 max-w-2xl">
+                Remplace ce texte par ton accroche principale : ce que tu fais, pour qui, et le résultat concret que tu apportes.
+            </p>
+            <div class="flex flex-wrap gap-4 pt-2">
+                <a href="#projets" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-500 text-white font-medium rounded-lg transition">
+                    Voir mes projets
+                </a>
+                <a href="#contact" class="px-6 py-3 bg-slate-800 hover:bg-slate-700 text-white font-medium rounded-lg transition">
+                    Me contacter
+                </a>
+            </div>
+        </section>
+    </main>
+
 </body>
 </html>
