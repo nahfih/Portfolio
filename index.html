@@ -27,7 +27,7 @@
         <nav class="flex items-center flex-wrap gap-x-5 gap-y-2">
 
             <!-- Lien vers la section Accueil (#accueil) -->
-            <a href="#accueil" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Accueil</a>
+            <a href="#" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">Accueil</a>
 
             <!-- Lien vers la section L'équipe (#equipe) -->
             <a href="#equipe" class="text-slate-300 text-sm hover:text-white transition whitespace-nowrap">L'équipe</a>
@@ -54,7 +54,214 @@
     </div>
 </header>
 
-    
+<!-- Section principale de l'équipe, avec marge haute pour éviter que la navbar fixe ne cache le titre au clic sur #equipe -->
+<section id="equipe" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
+
+    <!-- En-tête de la section : centré ou aligné à gauche avec espacement vertical entre titre et sous-texte -->
+    <div class="mb-12">
+
+        <!-- Petit badge ou surtitre pour situer la section -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Qui sommes-nous ?</p>
+
+        <!-- Titre principal de la section -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Notre équipe</h2>
+
+        <!-- Courte phrase d'introduction (tu peux garder du lorem en attendant ton texte final) -->
+        <p class="text-slate-400 max-w-2xl">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duo complémentaire alliant création de contenu, gestion de communauté et organisation opérationnelle.
+        </p>
+
+    </div>
+
+    <!-- Grille à 2 colonnes sur écrans moyens/grands (md:grid-cols-2) et 1 colonne sur mobile, avec 24px d'espace -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+
+        <!-- Carte profil 1 : Nah -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-6">
+
+            <!-- Partie haute de la carte : photo + infos principales -->
+            <div>
+
+                <!-- Conteneur flex pour aligner la photo et le nom/rôle côte à côte -->
+                <div class="flex items-center gap-4 mb-4">
+
+                    <!-- Photo carrée arrondie (object-cover évite de déformer le visage) -->
+                    <img src="photo-nah.jpg" alt="Photo de Nah" class="w-16 h-16 rounded-full object-cover border border-slate-700">
+
+                    <!-- Bloc texte à côté de la photo -->
+                    <div>
+
+                        <!-- Prénom et rôle -->
+                        <h3 class="text-xl font-bold text-white">Nah — Community Manager</h3>
+
+                        <!-- Année de début d'activité -->
+                        <p class="text-sm text-indigo-400">Assistante virtuelle & CM depuis 2025</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Petit paragraphe de parcours (texte neutre / lorem à compléter) -->
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Accompagnement sur la stratégie éditoriale, la création visuelle et l'animation des communautés en ligne.
+                </p>
+
+            </div>
+
+            <!-- Bouton de téléchargement du CV en bas de la carte -->
+            <div>
+
+                <!-- Lien de téléchargement (attribut download pour déclencher le téléchargement du fichier) -->
+                <a href="cv-nah.pdf" download class="inline-block bg-slate-800 hover:bg-slate-700 text-white text-sm font-medium px-4 py-2.5 rounded-lg border border-slate-700 transition">
+                    Télécharger le CV de Nah
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- Carte profil 2 : Anthonio -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-6">
+
+            <!-- Partie haute de la carte : photo + infos principales -->
+            <div>
+
+                <!-- Conteneur flex pour la photo et le nom/rôle -->
+                <div class="flex items-center gap-4 mb-4">
+
+                    <!-- Photo d'Anthonio -->
+                    <img src="photo-anthonio.jpg" alt="Photo d'Anthonio" class="w-16 h-16 rounded-full object-cover border border-slate-700">
+
+                    <!-- Nom, rôle et ancienneté -->
+                    <div>
+
+                        <!-- Prénom et rôle -->
+                        <h3 class="text-xl font-bold text-white">Anthonio — Virtual Assistant</h3>
+
+                        <!-- Année de début d'activité -->
+                        <p class="text-sm text-indigo-400">Assistant virtuel depuis 2024</p>
+
+                    </div>
+
+                </div>
+
+                <!-- Petit paragraphe de parcours (texte neutre / lorem à compléter) -->
+                <p class="text-slate-300 text-sm leading-relaxed">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Gestion opérationnelle, organisation du quotidien, suivi administratif et support client structuré.
+                </p>
+
+            </div>
+
+            <!-- Bouton de téléchargement du CV -->
+            <div>
+
+                <!-- Lien de téléchargement du CV d'Anthonio -->
+                <a href="cv-anthonio.pdf" download class="inline-block bg-slate-800 hover:bg-slate-700 text-white text-sm font-medium px-4 py-2.5 rounded-lg border border-slate-700 transition">
+                    Télécharger le CV d'Anthonio
+                </a>
+
+            </div>
+
+        </article>
+
+    </div>
+
+    <!-- Sous-section : Nos compétences (4 blocs) -->
+    <div class="mb-12">
+
+        <!-- Titre de la sous-section compétences -->
+        <h3 class="text-2xl font-bold text-white mb-6">Nos compétences</h3>
+
+        <!-- Grille à 4 colonnes sur grand écran (lg:grid-cols-4), 2 colonnes sur tablette (sm:grid-cols-2) et 1 sur mobile -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+
+            <!-- Bloc 1 : Virtual Assistant -->
+            <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-5">
+
+                <!-- Badge / icône simple en haut du bloc -->
+                <div class="w-10 h-10 rounded-lg bg-indigo-500/15 text-indigo-400 flex items-center justify-center font-bold mb-4">
+                    VA
+                </div>
+
+                <!-- Titre de la compétence -->
+                <h4 class="text-lg font-semibold text-white mb-2">Virtual Assistant</h4>
+
+                <!-- Outils maîtrisés -->
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Google Workspace, BlueStacks, Happn, organisation & suivi quotidien.
+                </p>
+
+            </div>
+
+            <!-- Bloc 2 : Community Management -->
+            <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-5">
+
+                <!-- Badge / icône CM -->
+                <div class="w-10 h-10 rounded-lg bg-indigo-500/15 text-indigo-400 flex items-center justify-center font-bold mb-4">
+                    CM
+                </div>
+
+                <!-- Titre de la compétence -->
+                <h4 class="text-lg font-semibold text-white mb-2">Community Management</h4>
+
+                <!-- Outils & plateformes maîtrisés -->
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Instagram, Facebook, TikTok, LinkedIn, Meta Business Suite, Canva, Photoshop, Illustrator.
+                </p>
+
+            </div>
+
+            <!-- Bloc 3 : Web Content Management -->
+            <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-5">
+
+                <!-- Badge / icône Web -->
+                <div class="w-10 h-10 rounded-lg bg-indigo-500/15 text-indigo-400 flex items-center justify-center font-bold mb-4">
+                    WEB
+                </div>
+
+                <!-- Titre de la compétence -->
+                <h4 class="text-lg font-semibold text-white mb-2">Web Content Management</h4>
+
+                <!-- Outils & gestion site web -->
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Google Analytics, administration et mise à jour de contenu sur site web.
+                </p>
+
+            </div>
+
+            <!-- Bloc 4 : Montage vidéo / Reels -->
+            <div class="bg-slate-900/70 border border-slate-800 rounded-xl p-5">
+
+                <!-- Badge / icône Vidéo -->
+                <div class="w-10 h-10 rounded-lg bg-indigo-500/15 text-indigo-400 flex items-center justify-center font-bold mb-4">
+                    VID
+                </div>
+
+                <!-- Titre de la compétence -->
+                <h4 class="text-lg font-semibold text-white mb-2">Montage vidéo / Reels</h4>
+
+                <!-- Logiciels de montage -->
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    CapCut, Adobe Premiere Pro, Adobe After Effects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- Bandeau de devise en bas de section -->
+    <div class="bg-indigo-950/40 border border-indigo-500/30 rounded-2xl p-6 text-center">
+
+        <!-- Devise mise en avant -->
+        <p class="text-lg md:text-xl font-bold text-white">
+            « Notre polyvalence fait notre force. »
+        </p>
+
+    </div>
+
+</section>
 
 </body>
 </html>
