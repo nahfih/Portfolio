@@ -86,7 +86,7 @@
                 <div class="flex items-center gap-4 mb-4">
 
                     <!-- Photo carrée arrondie (object-cover évite de déformer le visage) -->
-                    <img src="img/img1.png" alt="Photo de Nah" class="w-16 h-16 rounded-full object-cover border border-slate-700">
+                    <img src="img/profil/img1.png" alt="Photo de Nah" class="w-16 h-16 rounded-full object-cover border border-slate-700">
 
                     <!-- Bloc texte à côté de la photo -->
                     <div>
@@ -130,7 +130,7 @@
                 <div class="flex items-center gap-4 mb-4">
 
                     <!-- Photo d'Anthonio -->
-                    <img src="img/img2.webp" alt="Photo d'Anthonio" class="w-16 h-16 rounded-full object-cover border border-slate-700">
+                    <img src="img/profil/img2.webp" alt="Photo d'Anthonio" class="w-16 h-16 rounded-full object-cover border border-slate-700">
 
                     <!-- Nom, rôle et ancienneté -->
                     <div>
@@ -263,5 +263,552 @@
 
 </section>
 
+<!-- Section Services : ancre #services, marge haute pour la navbar fixe, largeur max centrée et espacement vertical -->
+<section id="services" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
+
+    <!-- En-tête de la section Services -->
+    <div class="mb-12">
+
+        <!-- Petit surtitre en majuscules indigo -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Nos services</p>
+
+        <!-- Titre principal de la section -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Des packs clairs, et du sur-mesure si besoin</h2>
+
+        <!-- Courte phrase d'introduction -->
+        <p class="text-slate-400 max-w-2xl">
+            Choisissez un pack mensuel pour déléguer en toute sérénité, ou optez pour une intervention ponctuelle selon vos priorités.
+        </p>
+
+    </div>
+
+    <!-- Grille des 3 packs : 1 colonne sur mobile, 3 colonnes égales dès grand écran (lg:grid-cols-3) -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch mb-8">
+
+        <!-- PACK 1 : STARTER -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-6">
+
+            <!-- Contenu principal du pack -->
+            <div>
+
+                <!-- Nom du pack -->
+                <h3 class="text-xl font-bold text-white mb-2">Pack Starter</h3>
+
+                <!-- Cible "Pour qui ?" -->
+                <p class="text-sm text-indigo-400 font-medium mb-4">Pour qui ? Petit business qui débute</p>
+
+                <!-- Liste des inclus -->
+                <ul class="space-y-3 text-sm text-slate-300">
+
+                    <!-- Élément 1 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>8 posts / mois + rédaction des légendes</span>
+
+                    </li>
+
+                    <!-- Élément 2 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>1h d'organisation / admin par semaine</span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Bouton de contact -->
+            <a href="#contact" class="block text-center bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 px-4 rounded-lg border border-slate-700 transition">
+                Discuter du Pack Starter
+            </a>
+
+        </article>
+
+        <!-- PACK 2 : CROISSANCE (mis en avant au centre) -->
+        <article class="bg-slate-900 border-2 border-indigo-500 rounded-2xl p-6 flex flex-col justify-between gap-6">
+
+            <!-- Contenu principal du pack -->
+            <div>
+
+                <!-- Titre + badge "Recommandé" alignés sur la même ligne -->
+                <div class="flex items-center justify-between gap-2 mb-2">
+
+                    <!-- Nom du pack -->
+                    <h3 class="text-xl font-bold text-white">Pack Croissance</h3>
+
+                    <!-- Badge mis en valeur -->
+                    <span class="text-xs font-semibold bg-indigo-500/20 text-indigo-300 px-2.5 py-1 rounded-full">
+                        Recommandé
+                    </span>
+
+                </div>
+
+                <!-- Cible "Pour qui ?" -->
+                <p class="text-sm text-indigo-400 font-medium mb-4">Pour qui ? Business qui veut grandir</p>
+
+                <!-- Liste des inclus -->
+                <ul class="space-y-3 text-sm text-slate-300">
+
+                    <!-- Élément 1 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>12–15 posts / mois + stories régulières</span>
+
+                    </li>
+
+                    <!-- Élément 2 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>Gestion des DM et animation de communauté</span>
+
+                    </li>
+
+                    <!-- Élément 3 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>Gestion des emails et organisation de l'agenda</span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Bouton principal -->
+            <a href="#contact" class="block text-center bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold py-2.5 px-4 rounded-lg transition">
+                Choisir le Pack Croissance
+            </a>
+
+        </article>
+
+        <!-- PACK 3 : PREMIUM -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-6">
+
+            <!-- Contenu principal du pack -->
+            <div>
+
+                <!-- Nom du pack -->
+                <h3 class="text-xl font-bold text-white mb-2">Pack Premium</h3>
+
+                <!-- Cible "Pour qui ?" -->
+                <p class="text-sm text-indigo-400 font-medium mb-4">Pour qui ? Entrepreneur débordé</p>
+
+                <!-- Liste des inclus -->
+                <ul class="space-y-3 text-sm text-slate-300">
+
+                    <!-- Élément 1 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>Tout le contenu du Pack Croissance</span>
+
+                    </li>
+
+                    <!-- Élément 2 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>Prospection ciblée et suivi des prospects</span>
+
+                    </li>
+
+                    <!-- Élément 3 -->
+                    <li class="flex items-start gap-2.5">
+
+                        <!-- Puce colorée -->
+                        <span class="text-indigo-400 font-bold">✓</span>
+
+                        <!-- Texte de l'action -->
+                        <span>Newsletter et reporting mensuel clair</span>
+
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <!-- Bouton de contact -->
+            <a href="#contact" class="block text-center bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 px-4 rounded-lg border border-slate-700 transition">
+                Discuter du Pack Premium
+            </a>
+
+        </article>
+
+    </div>
+
+    <!-- Encart complémentaire pour les missions ponctuelles / à la carte -->
+    <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-4">
+
+        <!-- Texte explicatif de l'offre à la carte -->
+        <div>
+
+            <!-- Titre du bloc à la carte -->
+            <h3 class="text-base font-bold text-white mb-1">Besoin d'une mission ponctuelle à la carte ?</h3>
+
+            <!-- Exemples concrets de prestations isolées -->
+            <p class="text-sm text-slate-400">
+                Montage de Reels/vidéos, création de visuels, tri d'emails, prospection ou mise à jour de contenu web : on s'adapte à vos besoins précis.
+            </p>
+
+        </div>
+
+        <!-- Lien direct vers le contact -->
+        <a href="#contact" class="text-sm font-semibold text-indigo-400 hover:text-indigo-300 whitespace-nowrap transition">
+            Demander un devis ponctuel →
+        </a>
+
+    </div>
+
+</section>
+
+<!-- Section Process : ancre #process, marge haute pour la navbar fixe, largeur max centrée et espacement vertical -->
+<section id="process" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
+
+    <!-- En-tête de la section Process -->
+    <div class="mb-12">
+
+        <!-- Petit surtitre en majuscules indigo -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Notre process</p>
+
+        <!-- Titre principal de la section -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Comment on travaille ensemble en 4 étapes</h2>
+
+        <!-- Courte phrase d'introduction -->
+        <p class="text-slate-400 max-w-2xl">
+            Un cadre clair, fluide et transparent pour que vous sachiez toujours où en est votre projet sans perdre de temps.
+        </p>
+
+    </div>
+
+    <!-- Grille des 4 étapes : 1 colonne sur mobile, 2 sur tablette, 4 sur grand écran (lg:grid-cols-4) -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+        <!-- ÉTAPE 01 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+
+            <!-- Numéro d'étape stylisé -->
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 font-extrabold text-sm">
+                01
+            </span>
+
+            <!-- Titre de l'étape -->
+            <h3 class="text-lg font-bold text-white">Appel découverte gratuit</h3>
+
+            <!-- Explication concrète pour le client -->
+            <p class="text-sm text-slate-400 leading-relaxed">
+                On échange ensemble pour comprendre votre business, vos objectifs, votre rythme et vos priorités du moment.
+            </p>
+
+        </article>
+
+        <!-- ÉTAPE 02 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+
+            <!-- Numéro d'étape stylisé -->
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 font-extrabold text-sm">
+                02
+            </span>
+
+            <!-- Titre de l'étape -->
+            <h3 class="text-lg font-bold text-white">Proposition + calendrier</h3>
+
+            <!-- Explication concrète pour le client -->
+            <p class="text-sm text-slate-400 leading-relaxed">
+                On vous soumet une proposition claire et un calendrier éditorial : vous validez tout avant qu'on ne poste quoi que ce soit.
+            </p>
+
+        </article>
+
+        <!-- ÉTAPE 03 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+
+            <!-- Numéro d'étape stylisé -->
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 font-extrabold text-sm">
+                03
+            </span>
+
+            <!-- Titre de l'étape -->
+            <h3 class="text-lg font-bold text-white">Création + publication</h3>
+
+            <!-- Explication concrète pour le client -->
+            <p class="text-sm text-slate-400 leading-relaxed">
+                On produit les contenus, on organise et on gère le quotidien : vous gagnez du temps et vous suivez l'avancement.
+            </p>
+
+        </article>
+
+        <!-- ÉTAPE 04 -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col gap-4">
+
+            <!-- Numéro d'étape stylisé -->
+            <span class="inline-flex items-center justify-center w-10 h-10 rounded-xl bg-indigo-500/15 text-indigo-400 font-extrabold text-sm">
+                04
+            </span>
+
+            <!-- Titre de l'étape -->
+            <h3 class="text-lg font-bold text-white">Reporting mensuel</h3>
+
+            <!-- Explication concrète pour le client -->
+            <p class="text-sm text-slate-400 leading-relaxed">
+                On fait le point ensemble avec des chiffres simples pour voir ce qui a fonctionné et ajuster le mois suivant.
+            </p>
+
+        </article>
+
+    </div>
+
+</section>
+
+<!-- Section Réalisations : ancre #realisations, marge haute pour la navbar fixe, largeur max centrée et espacement vertical -->
+<section id="realisations" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
+
+    <!-- En-tête de la section Réalisations -->
+    <div class="mb-12">
+
+        <!-- Petit surtitre en majuscules indigo -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Nos réalisations</p>
+
+        <!-- Titre principal de la section -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Exemples de projets et comptes gérés</h2>
+
+        <!-- Courte phrase d'introduction -->
+        <p class="text-slate-400 max-w-2xl">
+            Découvrez un aperçu de nos collaborations : création de contenu, gestion de communautés et structuration digitale sur différents secteurs.
+        </p>
+
+    </div>
+
+    <!-- Grille de 6 cartes : 1 colonne sur mobile, 2 sur tablette (md:grid-cols-2), 3 colonnes sur grand écran (lg:grid-cols-3) soit 2 lignes de 3 cartes -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+
+        <!-- ================= CARTE 1 ================= -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+
+            <!-- Partie haute : image + texte -->
+            <div>
+
+                <!-- Conteneur de l'image au format 16:9 (aspect-video) pour garder une hauteur uniforme -->
+                <div class="aspect-video bg-slate-800 overflow-hidden">
+
+                    <!-- Image de couverture du projet (à remplacer par ton fichier dans images/) -->
+                    <img src="img/réalisations/E1.png" alt="Aperçu Projet 1" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+
+                </div>
+
+                <!-- Zone de texte de la carte -->
+                <div class="p-6">
+
+                    <!-- Badge de secteur / catégorie -->
+                    <span class="inline-block text-xs font-semibold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full mb-3">
+                        E-commerce & Boutique
+                    </span>
+
+                    <!-- Nom du client ou du projet -->
+                    <h3 class="text-lg font-bold text-white mb-2">Nom de l'entreprise 1</h3>
+
+                    <!-- Description courte (problème résolu / mission) -->
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Refonte du calendrier éditorial, création de visuels produits et animation quotidienne de la communauté pour booster l'engagement.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Partie basse : boutons de redirection vers les plateformes -->
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-2">
+
+                <!-- Bouton Site Web (target="_blank" ouvre dans un nouvel onglet, rel="noopener noreferrer" sécurise le lien externe) -->
+                <a href="https://exemple.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-3 py-1.5 rounded-lg transition">
+                    Site Web
+                </a>
+
+                <!-- Bouton Facebook -->
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    Facebook
+                </a>
+
+                <!-- Bouton Instagram -->
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    Instagram
+                </a>
+
+                <!-- Bouton LinkedIn -->
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    LinkedIn
+                </a>
+
+                <!-- Bouton TikTok -->
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    TikTok
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- ================= CARTE 2 ================= -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+
+            <!-- Partie haute : image + texte -->
+            <div>
+
+                <!-- Conteneur image -->
+                <div class="aspect-video bg-slate-800 overflow-hidden">
+
+                    <!-- Image de couverture du projet 2 -->
+                    <img src="img/réalisations/E2.jpeg" alt="Aperçu Projet 2" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+
+                </div>
+
+                <!-- Zone de texte -->
+                <div class="p-6">
+
+                    <!-- Badge catégorie -->
+                    <span class="inline-block text-xs font-semibold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full mb-3">
+                        Coaching & Formation
+                    </span>
+
+                    <!-- Nom du client ou du projet -->
+                    <h3 class="text-lg font-bold text-white mb-2">Nom de l'entreprise 2</h3>
+
+                    <!-- Description courte -->
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Montage de Reels dynamiques, gestion des messages privés, organisation de l'agenda et suivi des prospects entrants.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Partie basse : boutons de redirection -->
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-2">
+
+                <!-- Bouton Site Web -->
+                <a href="https://exemple.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-3 py-1.5 rounded-lg transition">
+                    Site Web
+                </a>
+
+                <!-- Bouton Facebook -->
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    Facebook
+                </a>
+
+                <!-- Bouton Instagram -->
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    Instagram
+                </a>
+
+                <!-- Bouton LinkedIn -->
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    LinkedIn
+                </a>
+
+                <!-- Bouton TikTok -->
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    TikTok
+                </a>
+
+            </div>
+
+        </article>
+
+        <!-- ================= CARTE 3 ================= -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between">
+
+            <!-- Partie haute : image + texte -->
+            <div>
+
+                <!-- Conteneur image -->
+                <div class="aspect-video bg-slate-800 overflow-hidden">
+
+                    <!-- Image de couverture du projet 3 -->
+                    <img src="img/réalisations/E3.png" alt="Aperçu Projet 3" class="w-full h-full object-cover hover:scale-105 transition duration-300">
+
+                </div>
+
+                <!-- Zone de texte -->
+                <div class="p-6">
+
+                    <!-- Badge catégorie -->
+                    <span class="inline-block text-xs font-semibold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full mb-3">
+                        Restauration & Hôtellerie
+                    </span>
+
+                    <!-- Nom du client ou du projet -->
+                    <h3 class="text-lg font-bold text-white mb-2">Nom de l'entreprise 3</h3>
+
+                    <!-- Description courte -->
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Création de contenus vidéo immersifs, gestion de la e-réputation, mise en avant des offres saisonnières et suivi des réservations.
+                    </p>
+
+                </div>
+
+            </div>
+
+            <!-- Partie basse : boutons de redirection -->
+            <div class="px-6 pb-6 pt-2 flex flex-wrap gap-2">
+
+                <!-- Bouton Site Web -->
+                <a href="https://exemple.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-indigo-600 hover:bg-indigo-500 text-white px-3 py-1.5 rounded-lg transition">
+                    Site Web
+                </a>
+
+                <!-- Bouton Facebook -->
+                <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    Facebook
+                </a>
+
+                <!-- Bouton Instagram -->
+                <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    Instagram
+                </a>
+
+                <!-- Bouton LinkedIn -->
+                <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    LinkedIn
+                </a>
+
+                <!-- Bouton TikTok -->
+                <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="text-xs font-medium bg-slate-800 hover:bg-slate-700 text-slate-200 px-3 py-1.5 rounded-lg border border-slate-700 transition">
+                    TikTok
+                </a>
+
+            </div>
+
+        </article>
+
+    
+          
+
+               
 </body>
 </html>
