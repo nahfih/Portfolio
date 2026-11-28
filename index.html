@@ -805,10 +805,321 @@
             </div>
 
         </article>
-
+    </div>
+</section>
     
-          
+<!-- Section Résultats : ancre #resultats, marge haute pour la navbar fixe, largeur max centrée et espacement vertical -->
+<section id="resultats" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
 
-               
+    <!-- En-tête de la section Résultats -->
+    <div class="mb-12">
+
+        <!-- Petit surtitre en majuscules indigo -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Nos résultats</p>
+
+        <!-- Titre principal de la section -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Des preuves concrètes en images</h2>
+
+        <!-- Courte phrase d'introduction -->
+        <p class="text-slate-400 max-w-2xl">
+            Aperçus de statistiques clés en Community Management et suivi d'actions / clics côté Virtual Assistant.
+        </p>
+
+    </div>
+
+    <!-- Grille à 2 colonnes sur grand écran (lg:grid-cols-2), 1 colonne sur mobile -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
+        <!-- ================= CARTE KPI 1 : COMMUNITY MANAGEMENT ================= -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col">
+
+            <!-- Conteneur de la capture d'écran KPI CM (format adapté aux visuels/stats) -->
+            <div class="bg-slate-800 aspect-video overflow-hidden border-b border-slate-800">
+
+                <!-- Capture d'écran des statistiques CM (à remplacer par votre image dans images/) -->
+                <img src="img/resultats/result1.jfif" alt="Capture d'écran KPI Community Management" class="w-full h-full object-cover">
+
+            </div>
+
+            <!-- Zone d'explication sous la capture -->
+            <div class="p-6">
+
+                <!-- Badge identifiant le pôle -->
+                <span class="inline-block text-xs font-semibold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full mb-3">
+                    KPI Community Management
+                </span>
+
+                <!-- Titre de la performance mise en avant -->
+                <h3 class="text-lg font-bold text-white mb-2">Hausse de portée & engagement organique</h3>
+
+                <!-- Légende courte expliquant ce que montre la capture -->
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Aperçu des statistiques de visibilité, interactions et performances de publications sur une période donnée.
+                </p>
+
+            </div>
+
+        </article>
+
+        <!-- ================= CARTE KPI 2 : VIRTUAL ASSISTANT & CLICS ================= -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden flex flex-col">
+
+            <!-- Conteneur de la capture d'écran KPI VA / Clics -->
+            <div class="bg-slate-800 aspect-video overflow-hidden border-b border-slate-800">
+
+                <!-- Capture d'écran du nombre de clics ou suivi VA (à remplacer par votre image dans images/) -->
+                <img src="img/resultats/result2.jfif" alt="Capture d'écran nombre de clics et suivi VA" class="w-full h-full object-cover">
+
+            </div>
+
+            <!-- Zone d'explication sous la capture -->
+            <div class="p-6">
+
+                <!-- Badge identifiant le pôle -->
+                <span class="inline-block text-xs font-semibold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full mb-3">
+                    KPI Virtual Assistant • Clics & Suivi
+                </span>
+
+                <!-- Titre de la métrique mise en avant -->
+                <h3 class="text-lg font-bold text-white mb-2">Volume de clics et actions opérationnelles</h3>
+
+                <!-- Légende courte expliquant le contexte -->
+                <p class="text-sm text-slate-400 leading-relaxed">
+                    Suivi chiffré des clics générés, relances, organisation et exécution régulière des tâches confiées.
+                </p>
+
+            </div>
+
+        </article>
+
+    </div>
+
+</section>          
+
+<!-- Section Tarifs : version allégée pour éviter la répétition avec la section Services -->
+<section id="tarifs" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
+
+    <!-- En-tête de la section Tarifs -->
+    <div class="mb-10">
+
+        <!-- Petit surtitre en majuscules indigo -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Tarifs</p>
+
+        <!-- Titre principal concis -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Des repères clairs avant de démarrer</h2>
+
+        <!-- Phrase courte précisant que les détails sont dans Services -->
+        <p class="text-slate-400 max-w-2xl">
+            Retrouvez ci-dessous les bases tarifaires correspondant aux packs présentés dans <a href="#services" class="text-indigo-400 hover:underline">Services</a>.
+        </p>
+
+    </div>
+
+    <!-- Grille de 3 cartes compactes : 1 colonne sur mobile, 3 sur grand écran -->
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 items-stretch mb-6">
+
+        <!-- TARIF 1 : STARTER -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+
+            <!-- Nom + prix -->
+            <div>
+
+                <!-- Titre du pack -->
+                <h3 class="text-lg font-bold text-white mb-1">Starter</h3>
+
+                <!-- Repère de prix (à ajuster selon vos tarifs réels) -->
+                <p class="text-2xl font-extrabold text-white mb-2">À partir de 150 € <span class="text-sm font-normal text-slate-400">/ mois</span></p>
+
+                <!-- Courte phrase non répétitive -->
+                <p class="text-sm text-slate-400">Base légère pour lancer sa présence et alléger l'admin.</p>
+
+            </div>
+
+            <!-- Bouton vers contact -->
+            <a href="#contact" class="block text-center bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 px-4 rounded-lg border border-slate-700 transition">
+                Demander ce pack
+            </a>
+
+        </article>
+
+        <!-- TARIF 2 : CROISSANCE (mis en avant) -->
+        <article class="bg-slate-900 border-2 border-indigo-500 rounded-2xl p-6 flex flex-col justify-between gap-5">
+
+            <!-- Nom + prix -->
+            <div>
+
+                <!-- Titre + badge -->
+                <div class="flex items-center justify-between gap-2 mb-1">
+
+                    <!-- Titre du pack -->
+                    <h3 class="text-lg font-bold text-white">Croissance</h3>
+
+                    <!-- Badge -->
+                    <span class="text-xs font-semibold bg-indigo-500/20 text-indigo-300 px-2.5 py-0.5 rounded-full">
+                        Le plus choisi
+                    </span>
+
+                </div>
+
+                <!-- Repère de prix -->
+                <p class="text-2xl font-extrabold text-white mb-2">À partir de 290 € <span class="text-sm font-normal text-slate-400">/ mois</span></p>
+
+                <!-- Courte phrase non répétitive -->
+                <p class="text-sm text-slate-400">Équilibre idéal entre contenu régulier, communauté et organisation.</p>
+
+            </div>
+
+            <!-- Bouton principal -->
+            <a href="#contact" class="block text-center bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold py-2.5 px-4 rounded-lg transition">
+                Choisir Croissance
+            </a>
+
+        </article>
+
+        <!-- TARIF 3 : PREMIUM -->
+        <article class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+
+            <!-- Nom + prix -->
+            <div>
+
+                <!-- Titre du pack -->
+                <h3 class="text-lg font-bold text-white mb-1">Premium</h3>
+
+                <!-- Repère de prix -->
+                <p class="text-2xl font-extrabold text-white mb-2">À partir de 450 € <span class="text-sm font-normal text-slate-400">/ mois</span></p>
+
+                <!-- Courte phrase non répétitive -->
+                <p class="text-sm text-slate-400">Prise en charge élargie incluant prospection et suivi mensuel.</p>
+
+            </div>
+
+            <!-- Bouton vers contact -->
+            <a href="#contact" class="block text-center bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 px-4 rounded-lg border border-slate-700 transition">
+                Demander ce pack
+            </a>
+
+        </article>
+
+    </div>
+
+    <!-- Précision sur le sur-mesure -->
+    <p class="text-xs text-slate-400">
+        * Missions ponctuelles et devis personnalisés ajustés selon le volume réel demandé.
+    </p>
+
+</section>
+
+<!-- Section Contact : ancre #contact, marge haute pour la navbar fixe, largeur max centrée et espacement vertical -->
+<section id="contact" class="scroll-mt-24 max-w-6xl mx-auto px-6 py-20">
+
+    <!-- En-tête de la section Contact -->
+    <div class="mb-12">
+
+        <!-- Petit surtitre en majuscules indigo -->
+        <p class="text-indigo-400 text-sm font-semibold uppercase tracking-wider mb-2">Contact</p>
+
+        <!-- Titre principal de la section -->
+        <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3">Contactez-nous en un clic</h2>
+
+        <!-- Courte phrase d'accroche -->
+        <p class="text-slate-400 max-w-2xl">
+            Une question sur nos packs, une mission ponctuelle ou un appel découverte ? Choisissez le canal qui vous convient le mieux.
+        </p>
+
+    </div>
+
+    <!-- Grille à 2 colonnes sur écrans moyens/grands (md:grid-cols-2), 1 colonne sur mobile -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
+
+        <!-- CARTE 1 : E-MAIL DIRECT -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between gap-5">
+
+            <!-- Infos e-mail -->
+            <div>
+
+                <!-- Badge / libellé -->
+                <span class="inline-block text-xs font-semibold text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-full mb-3">
+                    E-mail
+                </span>
+
+                <!-- Titre -->
+                <h3 class="text-xl font-bold text-white mb-2">Écrire par courriel</h3>
+
+                <!-- Courte description -->
+                <p class="text-sm text-slate-400">
+                    Idéal pour détailler votre projet, partager un brief ou demander un devis.
+                </p>
+
+            </div>
+
+            <!-- Lien mailto cliquable (à remplacer par votre vraie adresse) -->
+            <a href="mailto:contact@exemple.com" class="inline-flex items-center justify-center bg-slate-800 hover:bg-slate-700 text-white text-sm font-semibold py-2.5 px-4 rounded-lg border border-slate-700 transition break-all">
+                contact@exemple.com
+            </a>
+
+        </div>
+
+        <!-- CARTE 2 : WHATSAPP DIRECT -->
+        <div class="bg-slate-900 border-2 border-indigo-500 rounded-2xl p-6 flex flex-col justify-between gap-5">
+
+            <!-- Infos WhatsApp -->
+            <div>
+
+                <!-- Badge / libellé -->
+                <span class="inline-block text-xs font-semibold text-indigo-300 bg-indigo-500/20 px-2.5 py-1 rounded-full mb-3">
+                    WhatsApp
+                </span>
+
+                <!-- Titre -->
+                <h3 class="text-xl font-bold text-white mb-2">Échanger en direct</h3>
+
+                <!-- Courte description -->
+                <p class="text-sm text-slate-400">
+                    Pratique pour un premier contact rapide ou caler un créneau d'appel découverte.
+                </p>
+
+            </div>
+
+            <!-- Lien WhatsApp (remplacer 261000000000 par votre indicatif + numéro sans + ni espaces) -->
+            <a href="https://wa.me/261000000000" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-semibold py-2.5 px-4 rounded-lg transition">
+                Démarrer sur WhatsApp →
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- Bandeau infos pratiques : fuseau horaire, disponibilité et liens sociaux -->
+    <div class="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-4 text-sm">
+
+        <!-- Fuseau horaire & disponibilité -->
+        <p class="text-slate-300">
+            <span class="font-semibold text-white">Disponibilité :</span> Travail à distance • Antananarivo (GMT+3) & accompagnement francophone.
+        </p>
+
+        <!-- Liens réseaux sociaux (à personnaliser ou retirer si inutile) -->
+        <div class="flex flex-wrap items-center gap-4">
+
+            <!-- Lien LinkedIn -->
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 font-medium transition">
+                LinkedIn
+            </a>
+
+            <!-- Lien Instagram -->
+            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 font-medium transition">
+                Instagram
+            </a>
+
+            <!-- Lien TikTok -->
+            <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" class="text-indigo-400 hover:text-indigo-300 font-medium transition">
+                TikTok
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
 </body>
 </html>
